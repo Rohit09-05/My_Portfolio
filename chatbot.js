@@ -263,7 +263,7 @@ const CHATBOT_CONFIG = {
             "AI-powered Productivity Tools"
         ],
 
-        resumePath: "Resume/Yash_Resume_2y.pdf",
+        resumePath: "Resume/YashResume_3y.pdf",
         website: "https://yashpal.site"
     },
 
@@ -404,7 +404,7 @@ BCA (Computer Science, Applied Statistics) — Bharat Institute of Technology, M
 - Website: https://yashpal.site
 
 **Resume:**
-Available for download at: Resume/Yash_Resume_2y.pdf
+Available for download at: Resume/YashResume_3y.pdf
 
 **Instructions:**
 1. Be friendly, professional, and helpful.
@@ -744,7 +744,7 @@ Use the quick action buttons below or ask me anything!
 
         // Resume/CV queries
         if (lowerMessage.match(/resume|cv|download|document/i)) {
-            return `You can download Yash's resume from the website at:\n📄 **Resume/Yash_Resume_2y.pdf**\n\nIt's available in the website header or contact section.\n\nWould you like to know about his skills, projects, or experience?`;
+            return `You can download Yash's resume from the website at:\n📄 **Resume/YashResume_3y.pdf**\n\nIt's available in the website header or contact section.\n\nWould you like to know about his skills, projects, or experience?`;
         }
 
         // Social media queries
